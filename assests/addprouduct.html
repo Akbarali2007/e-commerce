@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./prouduct.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="main">
+     <div class="container">
+        <input type="text" id="img-link" placeholder="Enter image URL">
+        <input type="text" id="name" placeholder="Enter Product Name">
+        <input type="text" id="price" placeholder="Enter Product Price">
+      <select id="productCategory">
+        <option value="nochose">Chose cetagouries</option>
+        <option value="Rado">Rado</option>
+        <option value="Tissot">Tissot</option>
+        <option value="cartier">Cartier</option>
+        <option value="Rolex">Rolex</option>
+        <option value="Omega">Omega</option>
+        <option value="Geneve">Geneve</option>
+        <option value="Other Accessories">Other Accessories</option>
+      </select>
+        <button id="addbtn" onclick="submitList()">Submit</button>
+     </div>
+        
+    </div>
+    <section>
+        <div id="prouduct-container">
+        <div class="card">
+            <img src="./images/collection Rado.jpg" alt="">
+            <p class="name">Rado</p>
+            <p class="price">$24.00</p>
+            <div class="buton-section">
+                <button class="btn">Edit</button>
+                <button class="btn">Remove</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="./images/collection Rado.jpg" alt="">
+            <p class="name">Rado</p>
+            <p class="price">$24.00</p>
+            <div class="buton-section">
+                <button class="btn">Edit</button>
+                <button class="btn">Remove</button>
+            </div>
+        </div>
+    </div>
+    </section>
+    <script src="./app.js"></script>
+</body>
+</html>
